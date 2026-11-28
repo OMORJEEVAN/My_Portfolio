@@ -1,7 +1,4 @@
-/**
- * ARIT PATRA — 3D SCROLLYTELLING & WEBGL ENGINE
- * Inspired by GenoTrace (DNA Zoom), HALION (Cybernetic Chip HUD), & KIN (Particle Field)
- */
+
 
 (function () {
   'use strict';
