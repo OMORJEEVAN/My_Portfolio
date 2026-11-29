@@ -3,27 +3,20 @@
 (function () {
   'use strict';
 
-  // ==========================================================================
-  // 1. STATE & GLOBAL VARIABLES
-  // ==========================================================================
   const canvas = document.getElementById('webgl-canvas');
   let scene, camera, renderer;
   let dnaGroup, chipGroup, particleCloud, neuralSynapses;
   let particlesGeometry, particlesMaterial;
 
-  // Mouse & Scroll Tracking
   const mouse = { x: 0, y: 0, targetX: 0, targetY: 0 };
   let scrollProgress = 0;
   let targetScrollProgress = 0;
 
-  // Sound Engine (Web Audio API)
+
   let audioCtx = null;
   let isAudioActive = false;
   let ambientOsc1 = null, ambientOsc2 = null, masterGain = null;
 
-  // ==========================================================================
-  // 2. THREE.JS INITIALIZATION
-  // ==========================================================================
   function initThree() {
     scene = new THREE.Scene();
     scene.fog = new THREE.FogExp2(0x03060a, 0.022);
